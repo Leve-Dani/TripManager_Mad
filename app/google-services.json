@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "716231022299",
+    "firebase_url": "https://tripmanager-76c58-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tripmanager-76c58",
+    "storage_bucket": "tripmanager-76c58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:716231022299:android:89687583eb2d96d0889efe",
+        "android_client_info": {
+          "package_name": "com.tripmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQD76zhzMcRGM7JO9NNudEt1U3S00eM9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
